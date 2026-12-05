@@ -33,3 +33,6 @@ nbdist/
 
 # Local database credentials - never commit this file
 db.properties
+
+# Eclipse settings
+.settings/
