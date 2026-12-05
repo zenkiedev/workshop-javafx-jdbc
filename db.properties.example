@@ -1,0 +1,6 @@
+# Copie este arquivo para db.properties.example no repo workshop-javafx-jdbc.
+# Preencha db.properties (que NÃO vai para o git) com os seus dados locais.
+user=dev
+password=
+dburl=jdbc:mysql://localhost:3306/coursejdbc
+useSSL=false
